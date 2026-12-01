@@ -2,7 +2,7 @@
 
 **Print record sheet** shows the unit's record sheet as it will print, on a page of the chosen paper size.
 
-<p align="center"><img src="https://raw.githubusercontent.com/mgarnett02/MechForger/main/docs/screenshots/record-sheet.png" alt="A BattleMech record sheet" width="520"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mgarnett02/MechForger/main/docs/screenshots/record-sheet-atlas.png" alt="A BattleMech record sheet" width="520"></p>
 
 ## The preview
 
